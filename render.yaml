@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: smarthome-relay
+    runtime: docker
+    plan: free
+    region: singapore
+    numInstances: 1
+    healthCheckPath: /healthz
+    envVars:
+      - key: HUB_ID
+        value: home_hub_01
+      - key: HUB_TOKEN
+        sync: false
+      - key: APP_TOKEN
+        sync: false
